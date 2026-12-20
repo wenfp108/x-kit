@@ -1,156 +1,190 @@
 [
   {
-    "tags": [ "Tech", "Science", "Finance" ],
-    "user": { "followersCount": 4239778 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134241352082964633",
-    "fullText": "RT @mark_k: How incredibly fortunate for @AnthropicAI that the researchers at Google who invented the Transformer in 2017 didn't share your…",
-    "createdAt": "Sat Dec 19 10:56:05 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 6029,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 0, "retweets": 224, "replies": 0 }
-  },
-  {
     "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 6556195 },
+    "user": { "followersCount": 6556738 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134459705598894566",
     "fullText": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8h",
     "createdAt": "Sun Dec 20 01:23:44 +0000 2026",
     "metrics": {
-      "likes": 17344,
-      "retweets": 1735,
-      "replies": 1222,
-      "quotes": 1199,
-      "bookmarks": 3203,
+      "likes": 17911,
+      "retweets": 1774,
+      "replies": 1261,
+      "quotes": 1243,
+      "bookmarks": 3349,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 1628, "retweets": 144, "replies": 135 }
+    "growth": { "views": 0, "likes": 567, "retweets": 39, "replies": 39 }
   },
   {
-    "tags": [ "Tech", "Science", "Politics" ],
-    "user": { "followersCount": 5403176 },
+    "tags": [ "Tech", "Politics", "Economy" ],
+    "user": { "followersCount": 239262874 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134391205349695706",
-    "fullText": "RT @michaeldweiss: The GRU’s first mass-casualty event in Europe — against a country with strong ties to Moscow, no less. This attack kille…",
-    "createdAt": "Sat Dec 19 20:51:33 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134756778826990060",
+    "fullText": "Postponing Starship launch to tomorrow. \n\nSeveral issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
+    "createdAt": "Sun Dec 20 21:04:12 +0000 2026",
+    "metrics": {
+      "likes": 25449,
+      "retweets": 2038,
+      "replies": 1676,
+      "quotes": 292,
+      "bookmarks": 482,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 25449, "retweets": 2038, "replies": 1676 }
+  },
+  {
+    "tags": [ "Finance", "Economy", "Crypto" ],
+    "user": { "followersCount": 1143300 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134790978976567688",
+    "fullText": "RT @unusual_whales: The combined income of all US workers has fallen below 50% of GDP for the first time since 1929, per Common Dreams.",
+    "createdAt": "Sun Dec 20 23:20:06 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 1700,
+      "retweets": 2460,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 90, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 2460, "replies": 0 }
   },
   {
     "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 774107 },
+    "user": { "followersCount": 774168 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134393605741752538",
     "fullText": "RT @michaeldweiss: The GRU’s first mass-casualty event in Europe — against a country with strong ties to Moscow, no less. This attack kille…",
     "createdAt": "Sat Dec 19 21:01:05 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 1697,
+      "retweets": 1737,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 83, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 40, "replies": 0 }
+  },
+  {
+    "tags": [ "Tech", "Science", "Politics" ],
+    "user": { "followersCount": 5403276 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134391205349695706",
+    "fullText": "RT @michaeldweiss: The GRU’s first mass-casualty event in Europe — against a country with strong ties to Moscow, no less. This attack kille…",
+    "createdAt": "Sat Dec 19 20:51:33 +0000 2026",
+    "metrics": {
+      "likes": 0,
+      "retweets": 1736,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 36, "replies": 0 }
   },
   {
     "tags": [ "Politics", "Geopolitics", "Science" ],
-    "user": { "followersCount": 2404369 },
+    "user": { "followersCount": 2404397 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134096390531813786",
     "fullText": "JUST IN - Trump admin bypasses Congress pushing through nearly $7 billion in offensive arms sales to Israel.",
     "createdAt": "Sat Dec 19 01:20:03 +0000 2026",
     "metrics": {
-      "likes": 3894,
-      "retweets": 855,
+      "likes": 3900,
+      "retweets": 859,
       "replies": 401,
       "quotes": 303,
-      "bookmarks": 447,
+      "bookmarks": 449,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 13, "retweets": 2, "replies": 0 }
+    "growth": { "views": 0, "likes": 6, "retweets": 4, "replies": 0 }
   },
   {
     "tags": [ "Tech", "Politics", "Economy" ],
-    "user": { "followersCount": 239261896 },
+    "user": { "followersCount": 239262874 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134718289553346720",
-    "fullText": "Allowing us to improve Grok Bot would be super appreciated!\n\nOn Wednesday this week, I will do an hour of Q&amp;A with the SpaceX team about what we can do to make Bot more useful.",
-    "createdAt": "Sun Dec 20 18:31:16 +0000 2026",
-    "metrics": {
-      "likes": 6722,
-      "retweets": 619,
-      "replies": 1220,
-      "quotes": 110,
-      "bookmarks": 341,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 6722, "retweets": 619, "replies": 1220 }
-  },
-  {
-    "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 774107 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134320626232123636",
-    "fullText": "Anthropic was built on JAX (for a long time they were the #1 JAX user by compute spend), on the Transformer architecture, on a decade of open publishing. Don't forget that the frontier stands on the shoulders of giants.",
-    "createdAt": "Sat Dec 19 16:11:05 +0000 2026",
-    "metrics": {
-      "likes": 6528,
-      "retweets": 543,
-      "replies": 147,
-      "quotes": 36,
-      "bookmarks": 542,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 335, "retweets": 30, "replies": 7 }
-  },
-  {
-    "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 350668 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134684994001863033",
-    "fullText": "RT @ConradMBlack: Rather than fade with disappointment into my dotage, I have decided, with some talented associates, to do something about…",
-    "createdAt": "Sun Dec 20 16:18:57 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134747705075478660",
+    "fullText": "RT @realMaalouf: Growing up is realizing that Hitler being labeled “right wing” is the result of decades of far-left academic propaganda.…",
+    "createdAt": "Sun Dec 20 20:28:09 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 1203,
+      "retweets": 1627,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 1203, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 1627, "replies": 0 }
+  },
+  {
+    "tags": [ "Tech", "Science", "Politics" ],
+    "user": { "followersCount": 5403276 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134750312737185848",
+    "fullText": "RT @YigalLevin: Lieutenant General Christian Freuding, Chief of the German Army, has returned from a trip to Ukraine and shared his impress…",
+    "createdAt": "Sun Dec 20 20:38:30 +0000 2026",
+    "metrics": {
+      "likes": 0,
+      "retweets": 1248,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 1248, "replies": 0 }
   },
   {
     "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 6556195 },
+    "user": { "followersCount": 774168 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134320626232123636",
+    "fullText": "Anthropic was built on JAX (for a long time they were the #1 JAX user by compute spend), on the Transformer architecture, on a decade of open publishing. Don't forget that the frontier stands on the shoulders of giants.",
+    "createdAt": "Sat Dec 19 16:11:05 +0000 2026",
+    "metrics": {
+      "likes": 6704,
+      "retweets": 556,
+      "replies": 149,
+      "quotes": 36,
+      "bookmarks": 563,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 176, "retweets": 13, "replies": 2 }
+  },
+  {
+    "tags": [ "Tech", "Science" ],
+    "user": { "followersCount": 6556738 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134404866571399541",
     "fullText": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays!",
     "createdAt": "Sat Dec 19 21:45:50 +0000 2026",
     "metrics": {
-      "likes": 6565,
-      "retweets": 271,
-      "replies": 780,
-      "quotes": 108,
-      "bookmarks": 431,
+      "likes": 6751,
+      "retweets": 276,
+      "replies": 797,
+      "quotes": 111,
+      "bookmarks": 453,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 444, "retweets": 13, "replies": 47 }
+    "growth": { "views": 0, "likes": 186, "retweets": 5, "replies": 17 }
+  },
+  {
+    "tags": [ "Finance", "Economy" ],
+    "user": { "followersCount": 350669 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134793490450059472",
+    "fullText": "RT @NateFriedman97: I met a Venezuelan at Mamdani’s Tax the Rich rally. He told me a joke they have back in Venezuela.\n\n\"You can be a socia…",
+    "createdAt": "Sun Dec 20 23:30:05 +0000 2026",
+    "metrics": {
+      "likes": 0,
+      "retweets": 1006,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 1006, "replies": 0 }
   },
   {
     "tags": [ "Finance", "Economy", "Crypto" ],
@@ -161,415 +195,194 @@
     "createdAt": "Sun Dec 20 16:23:36 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 767,
+      "retweets": 971,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 767, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 204, "replies": 0 }
+  },
+  {
+    "tags": [ "Politics", "Economy", "Geopolitics", "Science" ],
+    "user": { "followersCount": 3601965 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134752933233479732",
+    "fullText": "Elon Musk says all engagement metrics will be removed from the main feed of X. https://t.co/Nh46LWw8Kb",
+    "createdAt": "Sun Dec 20 20:48:55 +0000 2026",
+    "metrics": {
+      "likes": 1320,
+      "retweets": 328,
+      "replies": 289,
+      "quotes": 347,
+      "bookmarks": 273,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 1320, "retweets": 328, "replies": 289 }
+  },
+  {
+    "tags": [ "Crypto", "Finance" ],
+    "user": { "followersCount": 5247908 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134721059106763048",
+    "fullText": "A $50 billion Bitcoin bounty has sat in plain sight for nearly 18 years. Unclaimed. Here's why it never will be.",
+    "createdAt": "Sun Dec 20 18:42:16 +0000 2026",
+    "metrics": {
+      "likes": 3929,
+      "retweets": 460,
+      "replies": 217,
+      "quotes": 28,
+      "bookmarks": 324,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 1771, "retweets": 184, "replies": 59 }
   },
   {
     "tags": [ "Finance", "Science", "Geopolitics" ],
-    "user": { "followersCount": 1171959 },
+    "user": { "followersCount": 1171938 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134376698934346236",
     "fullText": "All rumors are false until officially denied.",
     "createdAt": "Sat Dec 19 19:53:54 +0000 2026",
     "metrics": {
-      "likes": 4062,
-      "retweets": 309,
-      "replies": 52,
-      "quotes": 9,
-      "bookmarks": 325,
+      "likes": 4123,
+      "retweets": 316,
+      "replies": 55,
+      "quotes": 10,
+      "bookmarks": 330,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 334, "retweets": 24, "replies": 5 }
+    "growth": { "views": 0, "likes": 61, "retweets": 7, "replies": 3 }
   },
   {
     "tags": [ "Crypto", "Tech", "Science" ],
-    "user": { "followersCount": 7885739 },
+    "user": { "followersCount": 7885774 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134125605926904042",
     "fullText": "One group whose efforts are important to appreciate are people over the years who have worked tirelessly on major protocol improvements that ended up not accepted.\n\nEveryone working on a major EIP runs risks like: (i) researchers like it, but client devs or other don't, (ii) we",
     "createdAt": "Sat Dec 19 03:16:09 +0000 2026",
     "metrics": {
-      "likes": 3104,
-      "retweets": 288,
-      "replies": 312,
+      "likes": 3143,
+      "retweets": 293,
+      "replies": 313,
       "quotes": 48,
-      "bookmarks": 157,
+      "bookmarks": 160,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 49, "retweets": 4, "replies": 7 }
-  },
-  {
-    "tags": [ "Tech", "Science", "Finance" ],
-    "user": { "followersCount": 4239778 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134222865356751101",
-    "fullText": "RT @Dogetothemoon: If you want a detailed explanation of why Elon Musk switched Starship from carbon fiber to stainless steel. https://t.co…",
-    "createdAt": "Sat Dec 19 09:42:37 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 607,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 0, "retweets": 13, "replies": 0 }
+    "growth": { "views": 0, "likes": 39, "retweets": 5, "replies": 1 }
   },
   {
     "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 6556195 },
+    "user": { "followersCount": 6556738 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134460488209863127",
     "fullText": "RT @danintheory: We made a millennial update to our math repo.\n\nhttps://t.co/L9PlM2pi8K",
     "createdAt": "Sun Dec 20 01:26:51 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 588,
+      "retweets": 600,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 32, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 12, "replies": 0 }
   },
   {
-    "tags": [ "Crypto", "Finance" ],
-    "user": { "followersCount": 5247678 },
+    "tags": [ "Tech", "Science", "Finance" ],
+    "user": { "followersCount": 4240055 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134721059106763048",
-    "fullText": "A $50 billion Bitcoin bounty has sat in plain sight for nearly 18 years. Unclaimed. Here's why it never will be.",
-    "createdAt": "Sun Dec 20 18:42:16 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134774682230640719",
+    "fullText": "RT @Yuchenj_UW: Imagine if SpaceX landed on Mars and immediately declared space travel an existential threat to humanity, so for safety rea…",
+    "createdAt": "Sun Dec 20 22:15:21 +0000 2026",
     "metrics": {
-      "likes": 2158,
-      "retweets": 276,
-      "replies": 158,
-      "quotes": 16,
-      "bookmarks": 146,
+      "likes": 0,
+      "retweets": 584,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 2158, "retweets": 276, "replies": 158 }
+    "growth": { "views": 0, "likes": 0, "retweets": 584, "replies": 0 }
   },
   {
     "tags": [ "Finance", "Science", "Geopolitics" ],
-    "user": { "followersCount": 1171959 },
+    "user": { "followersCount": 1171938 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134323125982789956",
     "fullText": "Assholes, cruel, diabolical.",
     "createdAt": "Sat Dec 19 16:21:01 +0000 2026",
     "metrics": {
-      "likes": 2273,
-      "retweets": 343,
+      "likes": 2299,
+      "retweets": 346,
       "replies": 30,
       "quotes": 2,
-      "bookmarks": 64,
+      "bookmarks": 66,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 82, "retweets": 12, "replies": 0 }
+    "growth": { "views": 0, "likes": 26, "retweets": 3, "replies": 0 }
   },
   {
     "tags": [ "Geopolitics", "Politics", "Economy" ],
-    "user": { "followersCount": 422332 },
+    "user": { "followersCount": 422328 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134493004261900434",
     "fullText": "This is really cool! So we're currently in Hangzhou, in the \"service center\" of the Xihu district.\n\nAlready the very concept of a \"service center\" is, imho, pretty cool and more countries should do this: they gather in one place literally all the administrative services citizens https://t.co/fwuylZ27UB",
     "createdAt": "Sun Dec 20 03:36:03 +0000 2026",
     "metrics": {
-      "likes": 1223,
-      "retweets": 194,
-      "replies": 68,
-      "quotes": 31,
-      "bookmarks": 199,
+      "likes": 1289,
+      "retweets": 209,
+      "replies": 70,
+      "quotes": 32,
+      "bookmarks": 206,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 204, "retweets": 33, "replies": 9 }
-  },
-  {
-    "tags": [ "Politics", "Economy", "Geopolitics", "Science" ],
-    "user": { "followersCount": 3601956 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134716722754302001",
-    "fullText": "BREAKING: Microsoft CEO Satya Nadella warns that AI has created a 'new physics of cyber,' saying anyone can now use an AI agent to unleash persistent attacks 'with capabilities that once required a nation-state'. https://t.co/eVjKYMOM9I",
-    "createdAt": "Sun Dec 20 18:25:02 +0000 2026",
-    "metrics": {
-      "likes": 910,
-      "retweets": 208,
-      "replies": 62,
-      "quotes": 59,
-      "bookmarks": 144,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 910, "retweets": 208, "replies": 62 }
+    "growth": { "views": 0, "likes": 66, "retweets": 15, "replies": 2 }
   },
   {
     "tags": [ "Tech", "Science", "Politics" ],
-    "user": { "followersCount": 5403176 },
+    "user": { "followersCount": 5403276 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134404497174573286",
     "fullText": "RT @lemire: Proportion of all PhD thesis at McGill that includes the word 'underscore'.\n\nI want to underscore how crazy that is.\n\nWhat do y…",
     "createdAt": "Sat Dec 19 21:44:22 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 337,
+      "retweets": 339,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 42, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 2, "replies": 0 }
+  },
+  {
+    "tags": [ "Finance", "Economy" ],
+    "user": { "followersCount": 2823942 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134747885094793331",
+    "fullText": "US housing demand is falling at a record pace:\n\nUS existing home sales dropped -6.2% MoM in November, to an annualized rate of 3.49 million units, the 3rd-lowest reading on record.\n\nYoY, existing home sales plunged -14.7%, their largest annual decline since September 2023.\n\nIn https://t.co/4hMLqmHI0l",
+    "createdAt": "Sun Dec 20 20:28:52 +0000 2026",
+    "metrics": {
+      "likes": 1087,
+      "retweets": 143,
+      "replies": 96,
+      "quotes": 28,
+      "bookmarks": 146,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 1087, "retweets": 143, "replies": 96 }
   },
   {
     "tags": [ "Tech", "Science", "Finance" ],
-    "user": { "followersCount": 4239778 },
+    "user": { "followersCount": 4240055 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134584533148438809",
     "fullText": "RT @ErikVoorhees: There is no scenario in which Anthropic ends up with omnipotence and singular control over safety. \n\nIf they succeed in t…",
     "createdAt": "Sun Dec 20 09:39:46 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 301,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 0, "retweets": 43, "replies": 0 }
-  },
-  {
-    "tags": [ "Tech", "Politics", "Economy" ],
-    "user": { "followersCount": 239261896 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134744767259165024",
-    "fullText": "RT @SpaceX: Go for propellant load. Teams will soon begin loading Starship with ~12 million pounds of liquid oxygen and liquid methane",
-    "createdAt": "Sun Dec 20 20:16:28 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 267,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 0, "retweets": 267, "replies": 0 }
-  },
-  {
-    "tags": [ "Tech", "Science", "Finance" ],
-    "user": { "followersCount": 4239778 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134640883077374273",
-    "fullText": "RT @esrtweet: Here's why I don't support \"pacing the frontier\": it cedes the lead in AI technology to bad guys.\n\nI will stipulate for the m…",
-    "createdAt": "Sun Dec 20 13:23:40 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 236,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 0, "retweets": 29, "replies": 0 }
-  },
-  {
-    "tags": [ "Tech", "Science", "Politics" ],
-    "user": { "followersCount": 5403176 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134388981022286093",
-    "fullText": "RT @sfmcguire79: The number of administrators at Pomona College has increased by 818% since 1981.\n\nThe student body has grown by only 20%,…",
-    "createdAt": "Sat Dec 19 20:42:42 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 222,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 0, "retweets": 37, "replies": 0 }
-  },
-  {
-    "tags": [ "Geopolitics", "Politics" ],
-    "user": { "followersCount": 2562454 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134597493107138865",
-    "fullText": "Video footage has been released showing the moment that a FP-5 “Flamingo” Long-Range, Ground-Launched Cruise Missile, produced by the Ukrainian defense firm Fire Point, struck the rail portion of the Kerch Strait Bridge last night during a large-scale combined drone and missile https://t.co/Qjs79rgfGZ",
-    "createdAt": "Sun Dec 20 10:31:15 +0000 2026",
-    "metrics": {
-      "likes": 1214,
-      "retweets": 102,
-      "replies": 14,
-      "quotes": 3,
-      "bookmarks": 86,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 515, "retweets": 33, "replies": 4 }
-  },
-  {
-    "tags": [ "Finance", "Economy", "Crypto" ],
-    "user": { "followersCount": 1143300 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134652583914655912",
-    "fullText": "RT @BrianCAlbrecht: Ahhh yes. We will set the right price control. Unlike those others who set the wrong price control. https://t.co/j7yGEF…",
-    "createdAt": "Sun Dec 20 14:10:10 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 207,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 0, "retweets": 27, "replies": 0 }
-  },
-  {
-    "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 386866 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134225384560361519",
-    "fullText": "Good Morning from Germany, where home prices have erased all of this year’s gains as high mortgage rates are squeezing affordability, forcing sellers to lower their asking prices and giving buyers more bargaining power. After rising 0.8% YTD through August, the Europace House https://t.co/X66XkvWTVB",
-    "createdAt": "Sat Dec 19 09:52:38 +0000 2026",
-    "metrics": {
-      "likes": 588,
-      "retweets": 84,
-      "replies": 37,
-      "quotes": 14,
-      "bookmarks": 140,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 11, "retweets": 0, "replies": 0 }
-  },
-  {
-    "tags": [ "Geopolitics", "Politics" ],
-    "user": { "followersCount": 2562454 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134599174180008273",
-    "fullText": "Multiple Ukrainian-produced FP-5 “Flamingo” Long-Range, Ground-Launched Cruise Missiles being launched at the Kerch Strait Bridge overnight from an unidentified location in Eastern Ukraine. https://t.co/4D5O1yzmkm",
-    "createdAt": "Sun Dec 20 10:37:56 +0000 2026",
-    "metrics": {
-      "likes": 1138,
-      "retweets": 113,
-      "replies": 13,
-      "quotes": 9,
-      "bookmarks": 46,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 393, "retweets": 31, "replies": 4 }
-  },
-  {
-    "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 2823901 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134693666547491074",
-    "fullText": "BREAKING: Commercial and industrial loans at all US commercial banks surged +$316 billion YoY in the week ended December 2nd, to $3.03 trillion, their highest since May 2020.\n\nThis also marks the 2nd-largest YoY increase since February 2023.\n\nYear-to-date, commercial and https://t.co/L78NwWhS59",
-    "createdAt": "Sun Dec 20 16:53:25 +0000 2026",
-    "metrics": {
-      "likes": 684,
-      "retweets": 89,
-      "replies": 120,
-      "quotes": 18,
-      "bookmarks": 69,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 684, "retweets": 89, "replies": 120 }
-  },
-  {
-    "tags": [ "Geopolitics", "Politics", "Economy" ],
-    "user": { "followersCount": 422332 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134527070000795792",
-    "fullText": "Today I learned that there's an ethnic minority in China - the Hèzhé (赫哲) people, nicknamed the \"fish-skin people\" - whose entire culture revolves around fish. To the point that their clothing are made entirely of fish skin 👇\n\nThey live on the border with Russia around the https://t.co/lENaZbp99l",
-    "createdAt": "Sun Dec 20 05:51:25 +0000 2026",
-    "metrics": {
-      "likes": 786,
-      "retweets": 100,
-      "replies": 16,
-      "quotes": 6,
-      "bookmarks": 79,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 146, "retweets": 19, "replies": 0 }
-  },
-  {
-    "tags": [ "Finance", "Economy", "Politics" ],
-    "user": { "followersCount": 2629629 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134411799684424076",
-    "fullText": "My point is that you can significantly raise your probabilities of making the right decisions by open-mindedly triangulating with believable people.\n\nEven in a terrible situation, you can still raise your probabilities of making the right decisions by open-mindedly triangulating https://t.co/7TbfRT2XEd",
-    "createdAt": "Sat Dec 19 22:13:23 +0000 2026",
-    "metrics": {
-      "likes": 640,
-      "retweets": 64,
-      "replies": 34,
-      "quotes": 13,
-      "bookmarks": 122,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 90, "retweets": 7, "replies": 5 }
-  },
-  {
-    "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 774107 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134357743981191201",
-    "fullText": "Russia is waging a war of aggression against Europe (no need to call it \"hybrid\", it's a war). Russia is truly the cancer of the world",
-    "createdAt": "Sat Dec 19 18:38:35 +0000 2026",
-    "metrics": {
-      "likes": 761,
-      "retweets": 72,
-      "replies": 118,
-      "quotes": 7,
-      "bookmarks": 35,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 52, "retweets": 2, "replies": 3 }
-  },
-  {
-    "tags": [ "Tech", "Science", "Finance" ],
-    "user": { "followersCount": 4239778 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134638778493063225",
-    "fullText": "RT @sdmat123: It's worth articulating exactly why this is evil.\n\nGeneral purpose technologies like machining, electricity, and computation…",
-    "createdAt": "Sun Dec 20 13:15:19 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 155,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 0, "retweets": 52, "replies": 0 }
-  },
-  {
-    "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 1434720 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134661980359098615",
-    "fullText": "RT @firesidealpha: Vinod Khosla reveals Anthropic's EA believers spent $1 billion planting aides in Congress: \"that's why they want the gov…",
-    "createdAt": "Sun Dec 20 14:47:30 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 139,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 0, "retweets": 139, "replies": 0 }
-  },
-  {
-    "tags": [ "Geopolitics", "Politics" ],
-    "user": { "followersCount": 2562454 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134517068930203813",
-    "fullText": "RT @EFischberger: Have you heard that John McEntee gives off 2016 energy? I'm hearing he gives off 2016 energy. Been hearing it a lot, actu…",
-    "createdAt": "Sun Dec 20 05:11:41 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 130,
+      "retweets": 309,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
@@ -578,259 +391,412 @@
     "growth": { "views": 0, "likes": 0, "retweets": 8, "replies": 0 }
   },
   {
-    "tags": [ "Politics", "Economy", "Geopolitics", "Science" ],
-    "user": { "followersCount": 3601956 },
+    "tags": [ "Politics", "Geopolitics", "Science" ],
+    "user": { "followersCount": 2404397 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134724896005767643",
-    "fullText": "Global EY survey of 21,500 employees found that 58% of them say checking the output of AI agents would take more effort than doing the work themselves.",
-    "createdAt": "Sun Dec 20 18:57:31 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134749783747444919",
+    "fullText": "JUST IN - Israeli Defense Minister, Avigdor Liberman, tells Board of Peace officials that if Hamas is not disarmed within 90 days, \"Israel will act to disarm Hamas by all means at its disposal.\"",
+    "createdAt": "Sun Dec 20 20:36:24 +0000 2026",
     "metrics": {
-      "likes": 570,
-      "retweets": 53,
-      "replies": 37,
-      "quotes": 16,
-      "bookmarks": 50,
+      "likes": 899,
+      "retweets": 153,
+      "replies": 46,
+      "quotes": 35,
+      "bookmarks": 60,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 570, "retweets": 53, "replies": 37 }
+    "growth": { "views": 0, "likes": 899, "retweets": 153, "replies": 46 }
   },
   {
-    "tags": [ "Tech", "Politics", "Economy" ],
-    "user": { "followersCount": 239261896 },
+    "tags": [ "Tech", "Science", "Finance" ],
+    "user": { "followersCount": 4240055 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134730207042875822",
-    "fullText": "RT @KettlebellDan: Grok Bot is increasingly useful to humanity which is the ultimate goal of SI",
-    "createdAt": "Sun Dec 20 19:18:37 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134640883077374273",
+    "fullText": "RT @esrtweet: Here's why I don't support \"pacing the frontier\": it cedes the lead in AI technology to bad guys.\n\nI will stipulate for the m…",
+    "createdAt": "Sun Dec 20 13:23:40 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 125,
+      "retweets": 243,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 125, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 7, "replies": 0 }
   },
   {
-    "tags": [ "Science" ],
-    "user": { "followersCount": 836784 },
+    "tags": [ "Politics", "Economy", "Geopolitics", "Science" ],
+    "user": { "followersCount": 3601965 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134359209181643003",
-    "fullText": "This @Nature piece calls for global eradication of measles. To put this in perspective, there has only been one human disease ever eradicated—smallpox. Realistically, the best we can aspire to, given the extreme contagiousness of measles (R0 of 12-18), is to get elimination",
-    "createdAt": "Sat Dec 19 18:44:24 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134781381691752751",
+    "fullText": "BREAKING: Iran set to close government offices nationwide on the 22nd of December due to worsening natural gas shortage",
+    "createdAt": "Sun Dec 20 22:41:58 +0000 2026",
     "metrics": {
-      "likes": 301,
-      "retweets": 86,
-      "replies": 15,
-      "quotes": 4,
-      "bookmarks": 30,
+      "likes": 861,
+      "retweets": 120,
+      "replies": 24,
+      "quotes": 26,
+      "bookmarks": 51,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 25, "retweets": 9, "replies": 4 }
+    "growth": { "views": 0, "likes": 861, "retweets": 120, "replies": 24 }
   },
   {
-    "tags": [ "Science" ],
-    "user": { "followersCount": 836784 },
+    "tags": [ "Finance", "Economy" ],
+    "user": { "followersCount": 386878 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134362500955283486",
-    "fullText": "The UK's Our Future Health has enrolled over 3 million participants (of 5 million planned) and is now the world's largest longitudinal research cohort. Such databanks as @UK_biobank and @AllofUsResearch have proven to be invaluable resources to help take medical practice to the https://t.co/DuIb9Wr0l9",
-    "createdAt": "Sat Dec 19 18:57:29 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134225384560361519",
+    "fullText": "Good Morning from Germany, where home prices have erased all of this year’s gains as high mortgage rates are squeezing affordability, forcing sellers to lower their asking prices and giving buyers more bargaining power. After rising 0.8% YTD through August, the Europace House https://t.co/X66XkvWTVB",
+    "createdAt": "Sat Dec 19 09:52:38 +0000 2026",
     "metrics": {
-      "likes": 211,
+      "likes": 588,
+      "retweets": 85,
+      "replies": 37,
+      "quotes": 14,
+      "bookmarks": 140,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 1, "replies": 0 }
+  },
+  {
+    "tags": [ "Geopolitics", "Politics", "Economy" ],
+    "user": { "followersCount": 422328 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134527070000795792",
+    "fullText": "Today I learned that there's an ethnic minority in China - the Hèzhé (赫哲) people, nicknamed the \"fish-skin people\" - whose entire culture revolves around fish. To the point that their clothing are made entirely of fish skin 👇\n\nThey live on the border with Russia around the https://t.co/lENaZbp99l",
+    "createdAt": "Sun Dec 20 05:51:25 +0000 2026",
+    "metrics": {
+      "likes": 840,
+      "retweets": 106,
+      "replies": 16,
+      "quotes": 7,
+      "bookmarks": 86,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 54, "retweets": 6, "replies": 0 }
+  },
+  {
+    "tags": [ "Finance", "Economy", "Politics" ],
+    "user": { "followersCount": 2629835 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134411799684424076",
+    "fullText": "My point is that you can significantly raise your probabilities of making the right decisions by open-mindedly triangulating with believable people.\n\nEven in a terrible situation, you can still raise your probabilities of making the right decisions by open-mindedly triangulating https://t.co/7TbfRT2XEd",
+    "createdAt": "Sat Dec 19 22:13:23 +0000 2026",
+    "metrics": {
+      "likes": 667,
+      "retweets": 65,
+      "replies": 35,
+      "quotes": 13,
+      "bookmarks": 124,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 27, "retweets": 1, "replies": 1 }
+  },
+  {
+    "tags": [ "Tech", "Science", "Finance" ],
+    "user": { "followersCount": 4240055 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134638778493063225",
+    "fullText": "RT @sdmat123: It's worth articulating exactly why this is evil.\n\nGeneral purpose technologies like machining, electricity, and computation…",
+    "createdAt": "Sun Dec 20 13:15:19 +0000 2026",
+    "metrics": {
+      "likes": 0,
+      "retweets": 171,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 16, "replies": 0 }
+  },
+  {
+    "tags": [ "Tech", "Science", "Finance" ],
+    "user": { "followersCount": 4240055 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134794171571679670",
+    "fullText": "RT @maxhodak_: 1. Frontier LLM companies should be limited by antitrust law to only selling tokens (or equiv) -- can't have any other busin…",
+    "createdAt": "Sun Dec 20 23:32:47 +0000 2026",
+    "metrics": {
+      "likes": 0,
+      "retweets": 168,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 168, "replies": 0 }
+  },
+  {
+    "tags": [ "Tech", "Science" ],
+    "user": { "followersCount": 774168 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134357743981191201",
+    "fullText": "Russia is waging a war of aggression against Europe (no need to call it \"hybrid\", it's a war). Russia is truly the cancer of the world",
+    "createdAt": "Sat Dec 19 18:38:35 +0000 2026",
+    "metrics": {
+      "likes": 771,
+      "retweets": 72,
+      "replies": 119,
+      "quotes": 7,
+      "bookmarks": 36,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 10, "retweets": 0, "replies": 1 }
+  },
+  {
+    "tags": [ "Finance", "Economy" ],
+    "user": { "followersCount": 2823942 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134775609565807095",
+    "fullText": "Commodity prices are falling sharply:\n\nThe Bloomberg Commodity Spot Index is down to 619.3, its lowest since January 2026.\n\nThis gauge tracks 23 physical commodities across energy, precious and industrial metals, agriculture, and livestock.\n\nThe index has declined -17% over the https://t.co/IVXAjYGHGI",
+    "createdAt": "Sun Dec 20 22:19:02 +0000 2026",
+    "metrics": {
+      "likes": 530,
       "retweets": 73,
-      "replies": 25,
-      "quotes": 6,
-      "bookmarks": 53,
+      "replies": 61,
+      "quotes": 11,
+      "bookmarks": 61,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 18, "retweets": 6, "replies": 1 }
+    "growth": { "views": 0, "likes": 530, "retweets": 73, "replies": 61 }
+  },
+  {
+    "tags": [ "Tech", "Science" ],
+    "user": { "followersCount": 1435067 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134661980359098615",
+    "fullText": "RT @firesidealpha: Vinod Khosla reveals Anthropic's EA believers spent $1 billion planting aides in Congress: \"that's why they want the gov…",
+    "createdAt": "Sun Dec 20 14:47:30 +0000 2026",
+    "metrics": {
+      "likes": 0,
+      "retweets": 153,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 14, "replies": 0 }
   },
   {
     "tags": [ "Crypto", "Finance" ],
-    "user": { "followersCount": 5247678 },
+    "user": { "followersCount": 5247908 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134699421967216849",
     "fullText": "RT @Eric_BIGfund: If you own any Bitcoin, or are considering buying some, this article is worth reading.",
     "createdAt": "Sun Dec 20 17:16:17 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 114,
+      "retweets": 150,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 114, "replies": 0 }
-  },
-  {
-    "tags": [ "Economy", "Politics" ],
-    "user": { "followersCount": 4728772 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134657594761626063",
-    "fullText": "Gold can strengthen central bank reserves, but mistaking a store of value for readily available liquidity can prove costly, Istvan Mak, Dmytro Solohub, and Etienne Vaccaro-Grange write in F&amp;D magazine. https://t.co/1KWyipk5kY https://t.co/3FjKNGvZew",
-    "createdAt": "Sun Dec 20 14:30:05 +0000 2026",
-    "metrics": {
-      "likes": 238,
-      "retweets": 38,
-      "replies": 18,
-      "quotes": 18,
-      "bookmarks": 67,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 230, "retweets": 36, "replies": 18 }
-  },
-  {
-    "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 2823901 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134723928266281265",
-    "fullText": "US small businesses are struggling.\n\nThe percentage of small businesses reporting poor sales as their single most important problem rose 1 point in September, to 11%, the highest reading since 2021.\n\nThis marks its 3rd consecutive monthly increase, making it the 3rd most-cited https://t.co/VYE4OC9vlh",
-    "createdAt": "Sun Dec 20 18:53:40 +0000 2026",
-    "metrics": {
-      "likes": 331,
-      "retweets": 51,
-      "replies": 58,
-      "quotes": 7,
-      "bookmarks": 34,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 331, "retweets": 51, "replies": 58 }
+    "growth": { "views": 0, "likes": 0, "retweets": 36, "replies": 0 }
   },
   {
     "tags": [ "Science" ],
-    "user": { "followersCount": 836784 },
+    "user": { "followersCount": 836790 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134667088165994541",
     "fullText": "For decades we've not known the mechanism for remission of Type 2 diabetes after bariatric surgery. It's the shift in the gut microbiome, independent of weight loss.\nhttps://t.co/GK6A9RAyib\nhttps://t.co/ycFjoTxG3d https://t.co/RUAym47dDC",
     "createdAt": "Sun Dec 20 15:07:48 +0000 2026",
     "metrics": {
-      "likes": 178,
-      "retweets": 48,
-      "replies": 19,
-      "quotes": 5,
-      "bookmarks": 66,
+      "likes": 243,
+      "retweets": 60,
+      "replies": 24,
+      "quotes": 6,
+      "bookmarks": 93,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 178, "retweets": 48, "replies": 19 }
+    "growth": { "views": 0, "likes": 65, "retweets": 12, "replies": 5 }
+  },
+  {
+    "tags": [ "Politics", "Economy", "Geopolitics", "Science" ],
+    "user": { "followersCount": 3601965 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134732670446039195",
+    "fullText": "Remittances to Latin America and the Caribbean are set to reach a record $180.9 billion in 2026, a 17th straight annual increase, with Mexico receiving $63.7 billion, according to the IDB.",
+    "createdAt": "Sun Dec 20 19:28:24 +0000 2026",
+    "metrics": {
+      "likes": 593,
+      "retweets": 65,
+      "replies": 17,
+      "quotes": 7,
+      "bookmarks": 44,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 320, "retweets": 31, "replies": 5 }
+  },
+  {
+    "tags": [ "Science" ],
+    "user": { "followersCount": 836790 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134359209181643003",
+    "fullText": "This @Nature piece calls for global eradication of measles. To put this in perspective, there has only been one human disease ever eradicated—smallpox. Realistically, the best we can aspire to, given the extreme contagiousness of measles (R0 of 12-18), is to get elimination",
+    "createdAt": "Sat Dec 19 18:44:24 +0000 2026",
+    "metrics": {
+      "likes": 304,
+      "retweets": 86,
+      "replies": 15,
+      "quotes": 5,
+      "bookmarks": 29,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 3, "retweets": 0, "replies": 0 }
+  },
+  {
+    "tags": [ "Economy", "Politics" ],
+    "user": { "followersCount": 4729251 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134657594761626063",
+    "fullText": "Gold can strengthen central bank reserves, but mistaking a store of value for readily available liquidity can prove costly, Istvan Mak, Dmytro Solohub, and Etienne Vaccaro-Grange write in F&amp;D magazine. https://t.co/1KWyipk5kY https://t.co/3FjKNGvZew",
+    "createdAt": "Sun Dec 20 14:30:05 +0000 2026",
+    "metrics": {
+      "likes": 279,
+      "retweets": 48,
+      "replies": 22,
+      "quotes": 19,
+      "bookmarks": 76,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 41, "retweets": 10, "replies": 4 }
+  },
+  {
+    "tags": [ "Science" ],
+    "user": { "followersCount": 836790 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134362500955283486",
+    "fullText": "The UK's Our Future Health has enrolled over 3 million participants (of 5 million planned) and is now the world's largest longitudinal research cohort. Such databanks as @UK_biobank and @AllofUsResearch have proven to be invaluable resources to help take medical practice to the https://t.co/DuIb9Wr0l9",
+    "createdAt": "Sat Dec 19 18:57:29 +0000 2026",
+    "metrics": {
+      "likes": 214,
+      "retweets": 73,
+      "replies": 25,
+      "quotes": 6,
+      "bookmarks": 54,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 3, "retweets": 0, "replies": 0 }
   },
   {
     "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 6556195 },
+    "user": { "followersCount": 6556738 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134404245030068551",
     "fullText": "RT @trq212: streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all…",
     "createdAt": "Sat Dec 19 21:43:21 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 96,
+      "retweets": 99,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 6, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 3, "replies": 0 }
+  },
+  {
+    "tags": [ "Politics", "Geopolitics", "Science" ],
+    "user": { "followersCount": 2404397 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134742664264503547",
+    "fullText": "NEW - Nvidia partners with Israel’s Sheba Medical Center to establish a new AI health research center in Sderot, with plans to open late March 2027.\nhttps://t.co/Jvq3NV1PoQ",
+    "createdAt": "Sun Dec 20 20:08:07 +0000 2026",
+    "metrics": {
+      "likes": 216,
+      "retweets": 58,
+      "replies": 20,
+      "quotes": 10,
+      "bookmarks": 32,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 173, "retweets": 44, "replies": 12 }
   },
   {
     "tags": [ "Finance", "Economy", "Politics" ],
-    "user": { "followersCount": 1995811 },
+    "user": { "followersCount": 1995823 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134353587912446397",
     "fullText": "https://t.co/SaA4YM0iEd",
     "createdAt": "Sat Dec 19 18:22:04 +0000 2026",
     "metrics": {
-      "likes": 281,
-      "retweets": 26,
-      "replies": 21,
+      "likes": 287,
+      "retweets": 27,
+      "replies": 22,
       "quotes": 4,
-      "bookmarks": 91,
+      "bookmarks": 92,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 20, "retweets": 1, "replies": 3 }
+    "growth": { "views": 0, "likes": 6, "retweets": 1, "replies": 1 }
+  },
+  {
+    "tags": [ "Tech", "Politics", "Economy" ],
+    "user": { "followersCount": 239262874 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134746167745638668",
+    "fullText": "RT @yunta_tsai: @XMoney is amazing. It works when my other annual-fee credit cards fail.",
+    "createdAt": "Sun Dec 20 20:22:02 +0000 2026",
+    "metrics": {
+      "likes": 0,
+      "retweets": 90,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 90, "replies": 0 }
   },
   {
     "tags": [ "Finance", "Economy", "Politics" ],
-    "user": { "followersCount": 1995811 },
+    "user": { "followersCount": 1995823 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134354528816538042",
     "fullText": "https://t.co/xuKKqyX4TI",
     "createdAt": "Sat Dec 19 18:25:48 +0000 2026",
     "metrics": {
-      "likes": 251,
+      "likes": 259,
       "retweets": 36,
       "replies": 19,
       "quotes": 3,
       "bookmarks": 48,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 15, "retweets": 4, "replies": 1 }
+    "growth": { "views": 0, "likes": 8, "retweets": 0, "replies": 0 }
   },
   {
     "tags": [ "Finance", "Economy", "Politics" ],
-    "user": { "followersCount": 1995811 },
+    "user": { "followersCount": 1995823 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134701689902969138",
     "fullText": "'AVENGERS: DOOMSDAY' TAKES IN $365 MILLION THROUGH SUNDAY AT US, CANADIAN THEATERS - DISNEY ESTIMATE\n\n'DUNE 3' BRINGS IN $78 MILLION THROUGH SUNDAY AT US, CANADIAN THEATERS - WARNER BROS ESTIMATES",
     "createdAt": "Sun Dec 20 17:25:18 +0000 2026",
     "metrics": {
-      "likes": 389,
-      "retweets": 28,
-      "replies": 42,
-      "quotes": 3,
-      "bookmarks": 21,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 389, "retweets": 28, "replies": 42 }
-  },
-  {
-    "tags": [ "Geopolitics", "Politics", "Economy" ],
-    "user": { "followersCount": 1493827 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134397625126306191",
-    "fullText": "scenes from haiti: over 30,000 people displaced in two weeks due to violence by gang and security forces\n\nphoto credit: ap/patrice noel https://t.co/7QHgnweJ4J",
-    "createdAt": "Sat Dec 19 21:17:03 +0000 2026",
-    "metrics": {
-      "likes": 196,
-      "retweets": 40,
-      "replies": 16,
-      "quotes": 3,
-      "bookmarks": 14,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 19, "retweets": 6, "replies": 0 }
-  },
-  {
-    "tags": [ "Geopolitics", "Politics" ],
-    "user": { "followersCount": 583933 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134634977299984779",
-    "fullText": "“There is a real need to make conflict prevention and peace-building a priority of American foreign policy,” asserts CFR conflict prevention expert Paul B. Stares. \n\nHis annual survey of more than 600 U.S. foreign policy experts rates the top concerns for 2027: https://t.co/D4btuuI3BC",
-    "createdAt": "Sun Dec 20 13:00:12 +0000 2026",
-    "metrics": {
-      "likes": 101,
-      "retweets": 35,
-      "replies": 7,
+      "likes": 503,
+      "retweets": 31,
+      "replies": 47,
       "quotes": 2,
-      "bookmarks": 38,
+      "bookmarks": 23,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 64, "retweets": 22, "replies": 5 }
+    "growth": { "views": 0, "likes": 114, "retweets": 3, "replies": 5 }
   },
   {
-    "tags": [ "Politics", "Economy", "Geopolitics", "Science" ],
-    "user": { "followersCount": 3601956 },
+    "tags": [ "Economy", "Politics" ],
+    "user": { "followersCount": 4729251 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134732670446039195",
-    "fullText": "Remittances to Latin America and the Caribbean are set to reach a record $180.9 billion in 2026, a 17th straight annual increase, with Mexico receiving $63.7 billion, according to the IDB.",
-    "createdAt": "Sun Dec 20 19:28:24 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134748194236186771",
+    "fullText": "Is Bitcoin money or an asset? In this episode of The Economy – How Do You Measure That, Jim Tebrake and Padma Hurree Gobin unpack how statisticians classify Bitcoin and why it comes down to one question: Who owes whom? https://t.co/jZpvAGtGTW https://t.co/OjD4n4cM4A",
+    "createdAt": "Sun Dec 20 20:30:05 +0000 2026",
     "metrics": {
-      "likes": 273,
-      "retweets": 34,
-      "replies": 12,
-      "quotes": 2,
-      "bookmarks": 16,
+      "likes": 98,
+      "retweets": 23,
+      "replies": 27,
+      "quotes": 15,
+      "bookmarks": 31,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 273, "retweets": 34, "replies": 12 }
+    "growth": { "views": 0, "likes": 98, "retweets": 23, "replies": 27 }
   },
   {
     "tags": [ "Finance", "Economy", "Crypto" ],
@@ -840,120 +806,239 @@
     "fullText": "Finales are really hard. After two stories there are a lot of characters and moving pieces, and the expectation is to wrap up all the arcs into an epic conclusion.",
     "createdAt": "Sun Dec 20 14:15:16 +0000 2026",
     "metrics": {
-      "likes": 359,
-      "retweets": 7,
-      "replies": 96,
+      "likes": 434,
+      "retweets": 8,
+      "replies": 100,
       "quotes": 0,
-      "bookmarks": 25,
+      "bookmarks": 28,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 301, "retweets": 4, "replies": 71 }
+    "growth": { "views": 0, "likes": 75, "retweets": 1, "replies": 4 }
+  },
+  {
+    "tags": [ "Geopolitics", "Politics", "Economy" ],
+    "user": { "followersCount": 1493887 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134397625126306191",
+    "fullText": "scenes from haiti: over 30,000 people displaced in two weeks due to violence by gang and security forces\n\nphoto credit: ap/patrice noel https://t.co/7QHgnweJ4J",
+    "createdAt": "Sat Dec 19 21:17:03 +0000 2026",
+    "metrics": {
+      "likes": 198,
+      "retweets": 40,
+      "replies": 16,
+      "quotes": 3,
+      "bookmarks": 14,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 2, "retweets": 0, "replies": 0 }
   },
   {
     "tags": [ "Economy", "Finance", "Crypto", "Politics" ],
-    "user": { "followersCount": 1809962 },
+    "user": { "followersCount": 1810076 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134698014161715381",
     "fullText": "A White-Collar Job Apocalypse Is Coming... The Firing Starts Next Year\nhttps://t.co/KjqdVaLYbA",
     "createdAt": "Sun Dec 20 17:10:42 +0000 2026",
     "metrics": {
-      "likes": 145,
-      "retweets": 21,
-      "replies": 30,
-      "quotes": 0,
-      "bookmarks": 17,
+      "likes": 189,
+      "retweets": 29,
+      "replies": 38,
+      "quotes": 2,
+      "bookmarks": 22,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 145, "retweets": 21, "replies": 30 }
+    "growth": { "views": 0, "likes": 44, "retweets": 8, "replies": 8 }
+  },
+  {
+    "tags": [ "Finance", "Economy", "Politics" ],
+    "user": { "followersCount": 2629835 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134782350797996315",
+    "fullText": "The two-minute rule specifies that you have to give someone an uninterrupted two minutes to explain their thinking before jumping in with your own. \n\nThis ensures that everyone has time to fully crystallize and communicate their thoughts without worrying they will be https://t.co/caKoRB58vT",
+    "createdAt": "Sun Dec 20 22:45:49 +0000 2026",
+    "metrics": {
+      "likes": 184,
+      "retweets": 20,
+      "replies": 12,
+      "quotes": 5,
+      "bookmarks": 42,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 184, "retweets": 20, "replies": 12 }
   },
   {
     "tags": [ "Economy", "Finance" ],
-    "user": { "followersCount": 1124752 },
+    "user": { "followersCount": 1124798 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134674917287219620",
     "fullText": "Really looking forward to reading this volume, edited by the amazing James Manyika and featuring an extraordinary group of contributors.\nWhile much of the conversation around AI focuses on immediate productivity, markets, and risks, what makes this book so important is its focus https://t.co/GU7gv9hpo6",
     "createdAt": "Sun Dec 20 15:38:55 +0000 2026",
     "metrics": {
-      "likes": 101,
-      "retweets": 15,
-      "replies": 4,
+      "likes": 111,
+      "retweets": 17,
+      "replies": 5,
       "quotes": 1,
-      "bookmarks": 40,
+      "bookmarks": 51,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 101, "retweets": 15, "replies": 4 }
+    "growth": { "views": 0, "likes": 10, "retweets": 2, "replies": 1 }
   },
   {
     "tags": [ "Crypto", "Finance" ],
-    "user": { "followersCount": 5247678 },
+    "user": { "followersCount": 5247908 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134702444684955931",
     "fullText": "RT @AlexesNakamoto: How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No for…",
     "createdAt": "Sun Dec 20 17:28:18 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 38,
+      "retweets": 47,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 38, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 9, "replies": 0 }
+  },
+  {
+    "tags": [ "Economy", "Politics" ],
+    "user": { "followersCount": 4729251 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134695334328905924",
+    "fullText": "Nearly everything you touch, use, or drink started out as a commodity, from the coffee beans in your cup to the minerals in your smartphone. Learn what commodities are, how they are traded, and why they play such an important role in the global economy. https://t.co/9Xn5JkQxHE",
+    "createdAt": "Sun Dec 20 17:00:03 +0000 2026",
+    "metrics": {
+      "likes": 94,
+      "retweets": 21,
+      "replies": 11,
+      "quotes": 6,
+      "bookmarks": 19,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 37, "retweets": 8, "replies": 2 }
   },
   {
     "tags": [ "Geopolitics", "Politics", "Economy" ],
-    "user": { "followersCount": 1493827 },
+    "user": { "followersCount": 1493887 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134659416498815139",
     "fullText": "strong motivation for anti-netanyahu majority in knesset to make new government work despite differences and not let bibi &amp; friends back into power.\n\nhttps://t.co/hI06zJZ27P",
     "createdAt": "Sun Dec 20 14:37:19 +0000 2026",
     "metrics": {
-      "likes": 187,
-      "retweets": 21,
-      "replies": 12,
+      "likes": 224,
+      "retweets": 25,
+      "replies": 14,
       "quotes": 0,
       "bookmarks": 4,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 185, "retweets": 21, "replies": 12 }
+    "growth": { "views": 0, "likes": 37, "retweets": 4, "replies": 2 }
+  },
+  {
+    "tags": [ "Geopolitics", "Politics" ],
+    "user": { "followersCount": 2562472 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134787685571330380",
+    "fullText": "According to a release from U.S. Central Command, since the start of the U.S. blockade of vessels traveling to and from Iran, 174 vessels have been redirected and 7 disabled to ensure compliance. Additionally, per the release, 122 vessels have been allowed bypass the blockade https://t.co/GHzZBU3YkS",
+    "createdAt": "Sun Dec 20 23:07:01 +0000 2026",
+    "metrics": {
+      "likes": 187,
+      "retweets": 18,
+      "replies": 11,
+      "quotes": 0,
+      "bookmarks": 15,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 187, "retweets": 18, "replies": 11 }
+  },
+  {
+    "tags": [ "Tech", "Science" ],
+    "user": { "followersCount": 1435067 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134735046955225544",
+    "fullText": "RT @ylecun: @gzeromedia @erikbryn Listen to economists when it comes to measuring and predicting the effects of AI on the labor market and…",
+    "createdAt": "Sun Dec 20 19:37:51 +0000 2026",
+    "metrics": {
+      "likes": 0,
+      "retweets": 33,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 15, "replies": 0 }
+  },
+  {
+    "tags": [ "Tech", "Science" ],
+    "user": { "followersCount": 1435067 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134661434088771948",
+    "fullText": "RT @gzeromedia: AI is fueling America's economic boom, but is that growth sustainable? Stanford economist @erikbryn unpacks the AI hype vs.…",
+    "createdAt": "Sun Dec 20 14:45:20 +0000 2026",
+    "metrics": {
+      "likes": 0,
+      "retweets": 30,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 12, "replies": 0 }
   },
   {
     "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 1165078 },
+    "user": { "followersCount": 1165080 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134287637389189213",
     "fullText": "After energy prices have fallen, which commodity markets are still pricing in disruption risk? Sarah Kiernan, co-head of Global Commodities Sales and Global Commodities Financing &amp; Structured Trading, discusses on The Markets: https://t.co/5LV0QrHobq https://t.co/m8adD559jL",
     "createdAt": "Sat Dec 19 14:00:00 +0000 2026",
     "metrics": {
       "likes": 68,
-      "retweets": 15,
+      "retweets": 16,
       "replies": 4,
       "quotes": 0,
       "bookmarks": 18,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 5, "retweets": 0, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 1, "replies": 0 }
   },
   {
-    "tags": [ "Economy", "Politics" ],
-    "user": { "followersCount": 4728772 },
+    "tags": [ "Finance", "Economy" ],
+    "user": { "followersCount": 350669 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134695334328905924",
-    "fullText": "Nearly everything you touch, use, or drink started out as a commodity, from the coffee beans in your cup to the minerals in your smartphone. Learn what commodities are, how they are traded, and why they play such an important role in the global economy. https://t.co/9Xn5JkQxHE",
-    "createdAt": "Sun Dec 20 17:00:03 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134750097875562513",
+    "fullText": "RT @insidegadsmind: $1,000 a month into Australia vs the USA since 2005.\n\nAustralia was winning until 2013. Then this happened. https://t.c…",
+    "createdAt": "Sun Dec 20 20:37:39 +0000 2026",
     "metrics": {
-      "likes": 57,
-      "retweets": 13,
-      "replies": 9,
-      "quotes": 5,
-      "bookmarks": 9,
+      "likes": 0,
+      "retweets": 29,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 57, "retweets": 13, "replies": 9 }
+    "growth": { "views": 0, "likes": 0, "retweets": 29, "replies": 0 }
+  },
+  {
+    "tags": [ "Finance", "Economy" ],
+    "user": { "followersCount": 1165080 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134649740688077049",
+    "fullText": "From infrastructure to healthcare, AI is creating potential opportunities in equities beyond the megacaps—as companies move from deploying AI to delivering measurable economic outcomes. Alexandra Wilson-Elizondo of Goldman Sachs Asset Management discusses her portfolio projection https://t.co/w9PUEXQefg",
+    "createdAt": "Sun Dec 20 13:58:52 +0000 2026",
+    "metrics": {
+      "likes": 55,
+      "retweets": 14,
+      "replies": 13,
+      "quotes": 1,
+      "bookmarks": 11,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 10, "retweets": 3, "replies": 0 }
   },
   {
     "tags": [ "Crypto", "Tech", "Science" ],
-    "user": { "followersCount": 7885739 },
+    "user": { "followersCount": 7885774 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134125985822024164",
     "fullText": "RT @vdWijden: I wrote down some thoughts about our discussion culture and how it changed over the last couple of months in Ethereum\n\nhttps:…",
@@ -969,59 +1054,8 @@
     "growth": { "views": 0, "likes": 0, "retweets": 0, "replies": 0 }
   },
   {
-    "tags": [ "Geopolitics", "Politics" ],
-    "user": { "followersCount": 583933 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134386542613324269",
-    "fullText": "Leaders from many of the world’s largest economies met in Miami for the G20 summit. As this year’s host, the United States centered the agenda on returning to the group’s traditional economic mandate, with a focus on economic growth, technological innovation, energy security, and https://t.co/1kWLSpZ7g0",
-    "createdAt": "Sat Dec 19 20:33:01 +0000 2026",
-    "metrics": {
-      "likes": 45,
-      "retweets": 12,
-      "replies": 3,
-      "quotes": 1,
-      "bookmarks": 12,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 5, "retweets": 3, "replies": 0 }
-  },
-  {
-    "tags": [ "Politics", "Geopolitics", "Science" ],
-    "user": { "followersCount": 2404369 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134742664264503547",
-    "fullText": "NEW - Nvidia partners with Israel’s Sheba Medical Center to establish a new AI health research center in Sderot, with plans to open late March 2027.\nhttps://t.co/Jvq3NV1PoQ",
-    "createdAt": "Sun Dec 20 20:08:07 +0000 2026",
-    "metrics": {
-      "likes": 43,
-      "retweets": 14,
-      "replies": 8,
-      "quotes": 2,
-      "bookmarks": 2,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 43, "retweets": 14, "replies": 8 }
-  },
-  {
-    "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 1165078 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134649740688077049",
-    "fullText": "From infrastructure to healthcare, AI is creating potential opportunities in equities beyond the megacaps—as companies move from deploying AI to delivering measurable economic outcomes. Alexandra Wilson-Elizondo of Goldman Sachs Asset Management discusses her portfolio projection https://t.co/w9PUEXQefg",
-    "createdAt": "Sun Dec 20 13:58:52 +0000 2026",
-    "metrics": {
-      "likes": 45,
-      "retweets": 11,
-      "replies": 13,
-      "quotes": 1,
-      "bookmarks": 7,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 28, "retweets": 7, "replies": 3 }
-  },
-  {
     "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 1434720 },
+    "user": { "followersCount": 1435067 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134671038776483974",
     "fullText": "RT @fsinton: Which AI models can ads actually pay for?\n\nAt list price, 28 of 30 models cost less per 1,000 chat turns than a $15 gross eCPM…",
@@ -1034,96 +1068,79 @@
       "bookmarks": 0,
       "views": 0
     },
+    "growth": { "views": 0, "likes": 0, "retweets": 0, "replies": 0 }
+  },
+  {
+    "tags": [ "Geopolitics", "Politics" ],
+    "user": { "followersCount": 583950 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134781977626611774",
+    "fullText": "RT @ChrisRMcGuire: Looking forward to this airing tomorrow!",
+    "createdAt": "Sun Dec 20 22:44:20 +0000 2026",
+    "metrics": {
+      "likes": 0,
+      "retweets": 19,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
     "growth": { "views": 0, "likes": 0, "retweets": 19, "replies": 0 }
   },
   {
-    "tags": [ "Economy", "Politics" ],
-    "user": { "followersCount": 4728772 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134563163370627535",
-    "fullText": "With public debt at historic highs, could financial repression make a comeback? It can help governments reduce debt, but at a cost to savers and investment. Listen to our colleague Neil explain how it works and why it matters on the latest @imf_podcast. https://t.co/oLyhbFzpzd https://t.co/ecVIrm1OMe",
-    "createdAt": "Sun Dec 20 08:14:51 +0000 2026",
-    "metrics": {
-      "likes": 57,
-      "retweets": 8,
-      "replies": 7,
-      "quotes": 2,
-      "bookmarks": 9,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 16, "retweets": 3, "replies": 1 }
-  },
-  {
-    "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 1434720 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134735046955225544",
-    "fullText": "RT @ylecun: @gzeromedia @erikbryn Listen to economists when it comes to measuring and predicting the effects of AI on the labor market and…",
-    "createdAt": "Sun Dec 20 19:37:51 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 18,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 0, "retweets": 18, "replies": 0 }
-  },
-  {
-    "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 1434720 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134661434088771948",
-    "fullText": "RT @gzeromedia: AI is fueling America's economic boom, but is that growth sustainable? Stanford economist @erikbryn unpacks the AI hype vs.…",
-    "createdAt": "Sun Dec 20 14:45:20 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 18,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 0, "retweets": 18, "replies": 0 }
-  },
-  {
-    "tags": [ "Economy", "Finance", "Crypto", "Politics" ],
-    "user": { "followersCount": 1809962 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134664299163627729",
-    "fullText": "A few years before starting Laughing Cats, my wife also wrote and performed “Goodbye” under her maiden name for the soundtrack of the 2022 Bruce Willis movie Wrong Place. Check it out. \nhttps://t.co/GWGYN0cdOT",
-    "createdAt": "Sun Dec 20 14:56:43 +0000 2026",
-    "metrics": {
-      "likes": 100,
-      "retweets": 4,
-      "replies": 15,
-      "quotes": 0,
-      "bookmarks": 1,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 100, "retweets": 4, "replies": 15 }
-  },
-  {
     "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 2823901 },
+    "user": { "followersCount": 2823942 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134733073744826585",
     "fullText": "The Kobeissi Letter for the week of December 21st has been published and may be viewed through the link below:\n\nhttps://t.co/9c65UCffkW\n\nThe Chart of the Week for the week of December 21st has been published. View or sign up for FREE through the link below:",
     "createdAt": "Sun Dec 20 19:30:00 +0000 2026",
     "metrics": {
-      "likes": 59,
-      "retweets": 6,
-      "replies": 3,
+      "likes": 104,
+      "retweets": 9,
+      "replies": 4,
       "quotes": 0,
+      "bookmarks": 7,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 45, "retweets": 3, "replies": 1 }
+  },
+  {
+    "tags": [ "Finance", "Economy", "Politics", "Geopolitics" ],
+    "user": { "followersCount": 3440088 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134792253507797012",
+    "fullText": "\"These People Have Lost Their Minds\": Tulsi Gabbard Unleashes On Anthropic Over Obsession With AI's 'Feelings' https://t.co/lKbodri343",
+    "createdAt": "Sun Dec 20 23:25:10 +0000 2026",
+    "metrics": {
+      "likes": 58,
+      "retweets": 10,
+      "replies": 4,
+      "quotes": 1,
       "bookmarks": 3,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 59, "retweets": 6, "replies": 3 }
+    "growth": { "views": 0, "likes": 58, "retweets": 10, "replies": 4 }
+  },
+  {
+    "tags": [ "Economy", "Finance", "Crypto", "Politics" ],
+    "user": { "followersCount": 1810076 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134664299163627729",
+    "fullText": "A few years before starting Laughing Cats, my wife also wrote and performed “Goodbye” under her maiden name for the soundtrack of the 2022 Bruce Willis movie Wrong Place. Check it out. \nhttps://t.co/GWGYN0cdOT",
+    "createdAt": "Sun Dec 20 14:56:43 +0000 2026",
+    "metrics": {
+      "likes": 118,
+      "retweets": 5,
+      "replies": 19,
+      "quotes": 0,
+      "bookmarks": 1,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 18, "retweets": 1, "replies": 4 }
   },
   {
     "tags": [ "Tech", "Science" ],
-    "user": { "followersCount": 1434720 },
+    "user": { "followersCount": 1435067 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134671755495035087",
     "fullText": "RT @PessimistsArc: It has never been more important to remember and learn from past fights to defend open source software.\n\nOne little know…",
@@ -1136,130 +1153,113 @@
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 11, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 0, "replies": 0 }
   },
   {
     "tags": [ "Finance", "Economy", "Politics", "Geopolitics" ],
-    "user": { "followersCount": 3440038 },
+    "user": { "followersCount": 3440088 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134730607607394784",
-    "fullText": "Is Santa Real? Retail Believes, Pensions Half-Believe, But Goldman's Flow Desk Warns 'Keep The Receipts' https://t.co/OtvBIVY50Q",
-    "createdAt": "Sun Dec 20 19:20:12 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134792456239755657",
+    "fullText": "*US: DISABLED 7 VESSELS ATTEMPTING TO VIOLATE BLOCKADE ON IRAN",
+    "createdAt": "Sun Dec 20 23:25:58 +0000 2026",
     "metrics": {
-      "likes": 37,
-      "retweets": 4,
-      "replies": 12,
-      "quotes": 0,
-      "bookmarks": 2,
+      "likes": 48,
+      "retweets": 3,
+      "replies": 6,
+      "quotes": 3,
+      "bookmarks": 1,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 37, "retweets": 4, "replies": 12 }
+    "growth": { "views": 0, "likes": 48, "retweets": 3, "replies": 6 }
   },
   {
     "tags": [ "Economy", "Finance", "Crypto", "Politics" ],
-    "user": { "followersCount": 1809962 },
+    "user": { "followersCount": 1810076 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134742133944799726",
     "fullText": "RT @SchiffGold: Peter Schiff argues that deposit insurance encourages reckless banking practices, warns of a looming crypto wipeout, and ex…",
     "createdAt": "Sun Dec 20 20:06:00 +0000 2026",
     "metrics": {
       "likes": 0,
-      "retweets": 8,
+      "retweets": 10,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 8, "replies": 0 }
-  },
-  {
-    "tags": [ "Geopolitics", "Politics", "Tech" ],
-    "user": { "followersCount": 307315 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134110304342519940",
-    "fullText": "A $1 billion expansion of the L3Harris solid rocket motor campus in Virginia will triple munitions manufacturing to meet the military's growing needs, the company said. https://t.co/IMocGsGHCT",
-    "createdAt": "Sat Dec 19 02:15:21 +0000 2026",
-    "metrics": {
-      "likes": 26,
-      "retweets": 5,
-      "replies": 1,
-      "quotes": 0,
-      "bookmarks": 2,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 3, "retweets": 0, "replies": 0 }
-  },
-  {
-    "tags": [ "Finance", "Economy", "Politics" ],
-    "user": { "followersCount": 10514562 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134741394086301931",
-    "fullText": "Microsoft Chief Executive Officer Satya Nadella said AI developers should limit access to tools that could cause the most harm, while giving cybersecurity professionals early access to technology that could help them prevent attacks https://t.co/CVRyxhJhhW",
-    "createdAt": "Sun Dec 20 20:03:04 +0000 2026",
-    "metrics": {
-      "likes": 17,
-      "retweets": 4,
-      "replies": 1,
-      "quotes": 1,
-      "bookmarks": 2,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 17, "retweets": 4, "replies": 1 }
+    "growth": { "views": 0, "likes": 0, "retweets": 2, "replies": 0 }
   },
   {
     "tags": [ "Geopolitics", "Politics" ],
-    "user": { "followersCount": 583933 },
+    "user": { "followersCount": 583950 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134651624370937935",
     "fullText": "“At the same time as wars are becoming cheaper and easier to start, they’re becoming harder to end,” says @DMiliband, president and CEO of the International Rescue Committee. “The result is that there are now 65 conflicts in 35 countries around the world, more than double the https://t.co/O1L1usHKAA",
     "createdAt": "Sun Dec 20 14:06:21 +0000 2026",
     "metrics": {
-      "likes": 19,
-      "retweets": 2,
+      "likes": 25,
+      "retweets": 3,
       "replies": 0,
+      "quotes": 0,
+      "bookmarks": 10,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 6, "retweets": 1, "replies": 0 }
+  },
+  {
+    "tags": [ "Finance", "Economy", "Politics", "Geopolitics" ],
+    "user": { "followersCount": 3440088 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134791879254331607",
+    "fullText": "Preview of content for pro subs: every single Investment Grade, High Yield bond and Institutional Loan offering in the AI sector in 2026. \n\nhttps://t.co/tPc30sZkwq https://t.co/CUTIw1i2dV",
+    "createdAt": "Sun Dec 20 23:23:41 +0000 2026",
+    "metrics": {
+      "likes": 14,
+      "retweets": 3,
+      "replies": 5,
       "quotes": 0,
       "bookmarks": 8,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 18, "retweets": 2, "replies": 0 }
+    "growth": { "views": 0, "likes": 14, "retweets": 3, "replies": 5 }
   },
   {
-    "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 145842 },
+    "tags": [ "Geopolitics", "Politics", "Tech" ],
+    "user": { "followersCount": 307325 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134699430909751343",
-    "fullText": "Larry McDonald sees a massive rotation from growth to value incoming. He highlights screaming buys in oil services, aluminum, and healthcare sectors as the market shifts. Email info@thebeartrapsreport.com to connect! #Investing #Stocks #LarryMcDonald #MarketRotation #ValueInve... https://t.co/5YFWtOTkbq",
-    "createdAt": "Sun Dec 20 17:16:19 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134110304342519940",
+    "fullText": "A $1 billion expansion of the L3Harris solid rocket motor campus in Virginia will triple munitions manufacturing to meet the military's growing needs, the company said. https://t.co/IMocGsGHCT",
+    "createdAt": "Sat Dec 19 02:15:21 +0000 2026",
     "metrics": {
-      "likes": 20,
-      "retweets": 2,
-      "replies": 2,
+      "likes": 27,
+      "retweets": 6,
+      "replies": 1,
       "quotes": 0,
-      "bookmarks": 7,
+      "bookmarks": 2,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 20, "retweets": 2, "replies": 2 }
+    "growth": { "views": 0, "likes": 1, "retweets": 1, "replies": 0 }
   },
   {
-    "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 145842 },
+    "tags": [ "Geopolitics", "Politics" ],
+    "user": { "followersCount": 2562472 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134660170139816366",
-    "fullText": "Elon Musk says the credit crisis is already here. Larry McDonald breaks down the reality of these deteriorating conditions and what it means for your portfolio. Questions? Email us at info@thebeartrapsreport.com\n\n#CreditCrisis #Economy #Investing #ElonMusk #BearTrapsReport https://t.co/A51lT4jf2J",
-    "createdAt": "Sun Dec 20 14:40:19 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134789218602012858",
+    "fullText": "RT @alexplitsas: Mike did a lot in two years as a principal negotiator for the U.S.-KSA Strategic Defense Agreement, chaired the Security T…",
+    "createdAt": "Sun Dec 20 23:13:06 +0000 2026",
     "metrics": {
-      "likes": 22,
-      "retweets": 3,
-      "replies": 5,
+      "likes": 0,
+      "retweets": 6,
+      "replies": 0,
       "quotes": 0,
-      "bookmarks": 3,
+      "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 21, "retweets": 3, "replies": 4 }
+    "growth": { "views": 0, "likes": 0, "retweets": 6, "replies": 0 }
   },
   {
     "tags": [ "Geopolitics", "Politics", "Economy" ],
-    "user": { "followersCount": 422332 },
+    "user": { "followersCount": 422328 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134516477550023098",
     "fullText": "RT @veMidCRV: This was also my experience. These places are not only reserved for major cities like Hangzhou or Shenzhen. \n\nEven in a small…",
@@ -1275,165 +1275,199 @@
     "growth": { "views": 0, "likes": 0, "retweets": 0, "replies": 0 }
   },
   {
-    "tags": [ "Politics", "Economy", "Science" ],
-    "user": { "followersCount": 26355102 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134735619741855910",
-    "fullText": "The number of students a country has abroad in part reflects its engagement with the world. We explain why young Chinese increasingly prefer to study at home https://t.co/sDGbRIQH6J",
-    "createdAt": "Sun Dec 20 19:40:07 +0000 2026",
-    "metrics": {
-      "likes": 11,
-      "retweets": 3,
-      "replies": 1,
-      "quotes": 0,
-      "bookmarks": 4,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 11, "retweets": 3, "replies": 1 }
-  },
-  {
-    "tags": [ "Finance", "Economy", "Politics", "Geopolitics" ],
-    "user": { "followersCount": 3440038 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134736891039596600",
-    "fullText": "\"Maybe In Different Words\": Trump Says Feuding Bessent And Lutnick Were Saying \"Something Very Similar\" https://t.co/JWswsHqTOJ",
-    "createdAt": "Sun Dec 20 19:45:10 +0000 2026",
-    "metrics": {
-      "likes": 26,
-      "retweets": 2,
-      "replies": 2,
-      "quotes": 0,
-      "bookmarks": 3,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 26, "retweets": 2, "replies": 2 }
-  },
-  {
-    "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 350668 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134735679372296368",
-    "fullText": "Now he’s projecting his own behavior on to me.  I have no idea who this guy is.  Can someone that knows him do a mental welfare check?",
-    "createdAt": "Sun Dec 20 19:40:22 +0000 2026",
-    "metrics": {
-      "likes": 22,
-      "retweets": 1,
-      "replies": 14,
-      "quotes": 0,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 22, "retweets": 1, "replies": 14 }
-  },
-  {
     "tags": [ "Finance", "Economy", "Politics" ],
-    "user": { "followersCount": 10514562 },
+    "user": { "followersCount": 10514646 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134726290569613703",
-    "fullText": "The Duterte dynasty has suffered a blow that was long coming, writes @rpollard, but family politics is alive and well in the Philippines. Still, the path ahead isn't clear for the Marcos clan (via @opinion)  https://t.co/r5iHkD9aly",
-    "createdAt": "Sun Dec 20 19:03:03 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134793566215946368",
+    "fullText": "In 1945 the world saw what an atomic bomb could do in an instant. \n\nEight decades later, it’s still learning what it can do over a lifetime. https://t.co/G36CcNQmAB",
+    "createdAt": "Sun Dec 20 23:30:23 +0000 2026",
     "metrics": {
-      "likes": 6,
-      "retweets": 1,
-      "replies": 4,
-      "quotes": 1,
+      "likes": 7,
+      "retweets": 4,
+      "replies": 0,
+      "quotes": 0,
       "bookmarks": 2,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 6, "retweets": 1, "replies": 4 }
+    "growth": { "views": 0, "likes": 7, "retweets": 4, "replies": 0 }
   },
   {
     "tags": [ "Economy", "Finance" ],
-    "user": { "followersCount": 1124752 },
+    "user": { "followersCount": 1124798 },
     "images": [],
     "tweetUrl": "https://x.com/undefined/status/2134407882799980653",
     "fullText": "RT @GstaadGuyPod: The worst response to anxiety is paralysis. \n\nMohamed El-Erian (@elerianm) and The Gstaad Guy (@GstaadG) discuss anxiety…",
     "createdAt": "Sat Dec 19 21:57:49 +0000 2026",
     "metrics": {
       "likes": 0,
+      "retweets": 5,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 1, "replies": 0 }
+  },
+  {
+    "tags": [ "Geopolitics", "Politics" ],
+    "user": { "followersCount": 2562472 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134796283416100922",
+    "fullText": "According to a release from the United Kingdom Maritime Trade Operations (UKMTO) Centre, a bulk carrier traveling in the Strait of Hormuz was struck on its starboard side causing a fire. This is the second update from the service today. https://t.co/e0O8Z11YJN",
+    "createdAt": "Sun Dec 20 23:41:11 +0000 2026",
+    "metrics": {
+      "likes": 18,
       "retweets": 4,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 0, "replies": 0 }
+    "growth": { "views": 0, "likes": 18, "retweets": 4, "replies": 0 }
   },
   {
     "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 145842 },
+    "user": { "followersCount": 145848 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134678861778767879",
-    "fullText": "Age - First Day Second Term\n\nDonald Trump: 78 years\nRonald Reagan: 73 years\nGeorge W. Bush: 58 years\nBarack Obama: 51 years\nBill Clinton: 50 years\n\n*Joe Biden (1st/only term start): 78 years.",
-    "createdAt": "Sun Dec 20 15:54:35 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134748754276438070",
+    "fullText": "Is another Lehman moment looming? Larry McDonald breaks down the risks facing our banking system and why he's watching the financials closely. Email info@thebeartrapsreport.com to connect. #BankingCrisis #Finance #Economy #Investing https://t.co/wW39VMh2RB",
+    "createdAt": "Sun Dec 20 20:32:19 +0000 2026",
     "metrics": {
-      "likes": 23,
+      "likes": 16,
+      "retweets": 2,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 4,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 16, "retweets": 2, "replies": 0 }
+  },
+  {
+    "tags": [ "Economy", "Finance" ],
+    "user": { "followersCount": 1124798 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134696298431279155",
+    "fullText": "FYI. Includes a summary by Ceyla Pazarbasioglu of the latest G30 meeting.\n#economy #markets #g30 @GroupofThirty @CeylaP_IMF @GitaGopinath",
+    "createdAt": "Sun Dec 20 17:03:52 +0000 2026",
+    "metrics": {
+      "likes": 17,
+      "retweets": 1,
+      "replies": 5,
+      "quotes": 1,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 4, "retweets": 0, "replies": 1 }
+  },
+  {
+    "tags": [ "Politics", "Economy", "Science" ],
+    "user": { "followersCount": 26355269 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134785968221593954",
+    "fullText": "The vice-president may have hoped to soft-launch a 2028 presidential bid at Turning Point USA’s annual AmericaFest conference. Instead, he found a party faction hungry for change https://t.co/1whpzLP05l\n\nPhoto: Getty Images https://t.co/E02FRuAeFm",
+    "createdAt": "Sun Dec 20 23:00:11 +0000 2026",
+    "metrics": {
+      "likes": 13,
+      "retweets": 2,
+      "replies": 5,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 13, "retweets": 2, "replies": 5 }
+  },
+  {
+    "tags": [ "Politics", "Economy", "Science" ],
+    "user": { "followersCount": 26355269 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134790970491260961",
+    "fullText": "Supporters argue that a new federal education programme will give poor and middle class parents the freedom to choose the right school for their children. \n\nBut opponents worry it will be regressive https://t.co/iaS9jLkgsy",
+    "createdAt": "Sun Dec 20 23:20:04 +0000 2026",
+    "metrics": {
+      "likes": 4,
+      "retweets": 2,
+      "replies": 2,
+      "quotes": 0,
+      "bookmarks": 2,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 4, "retweets": 2, "replies": 2 }
+  },
+  {
+    "tags": [ "Finance", "Economy" ],
+    "user": { "followersCount": 145848 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134773010582388801",
+    "fullText": "Prime brokers (GS, JPM, BofA, Citi) ran ~4x leverage on Situational Awareness’s public AI longs, with recourse to the private book including Anthropic as backstop collateral.July 2026 margin calls hit the liquid side. Fund sold the entire public portfolio to Citadel at a discount https://t.co/LUjOhQl8Ex",
+    "createdAt": "Sun Dec 20 22:08:42 +0000 2026",
+    "metrics": {
+      "likes": 9,
+      "retweets": 1,
+      "replies": 1,
+      "quotes": 1,
+      "bookmarks": 1,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 9, "retweets": 1, "replies": 1 }
+  },
+  {
+    "tags": [ "Finance", "Economy" ],
+    "user": { "followersCount": 145848 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134748252184735773",
+    "fullText": "Larry McDonald warns of major political gridlock in 2027. Will this trigger a massive bond rally or threaten growth? Discover why he's eyeing solar stocks like FSLR. Questions? Email us at info@thebeartrapsreport.com. #Markets #Investing #Economy #Trading #FSLR https://t.co/7aNHqtLQKc",
+    "createdAt": "Sun Dec 20 20:30:19 +0000 2026",
+    "metrics": {
+      "likes": 13,
       "retweets": 1,
       "replies": 2,
       "quotes": 0,
       "bookmarks": 2,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 23, "retweets": 1, "replies": 2 }
+    "growth": { "views": 0, "likes": 13, "retweets": 1, "replies": 2 }
   },
   {
-    "tags": [ "Economy", "Finance" ],
-    "user": { "followersCount": 1124752 },
+    "tags": [ "Geopolitics", "Politics" ],
+    "user": { "followersCount": 583950 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134696298431279155",
-    "fullText": "FYI. Includes a summary by Ceyla Pazarbasioglu of the latest G30 meeting.\n#economy #markets #g30 @GroupofThirty @CeylaP_IMF @GitaGopinath",
-    "createdAt": "Sun Dec 20 17:03:52 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134762017860829520",
+    "fullText": "Commerce Secretary Howard Lutnick faced a grilling from senators on Thursday as Congress investigates how China gained access to advanced AI chips in the wake of the Nvidia scandal.\n\nPart of the answer lies in the Commerce Department’s decision not to enforce tighter export https://t.co/47wjwkgpii",
+    "createdAt": "Sun Dec 20 21:25:01 +0000 2026",
     "metrics": {
-      "likes": 13,
+      "likes": 7,
       "retweets": 1,
-      "replies": 4,
-      "quotes": 1,
-      "bookmarks": 0,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 13, "retweets": 1, "replies": 4 }
-  },
-  {
-    "tags": [ "Politics", "Economy", "Science" ],
-    "user": { "followersCount": 26355102 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134738101121511716",
-    "fullText": "RT @arynbraun: My take on Vance’s bad day at AmericaFest, from the trenches in Phoenix\nhttps://t.co/4E8oh6KveY",
-    "createdAt": "Sun Dec 20 19:49:59 +0000 2026",
-    "metrics": {
-      "likes": 0,
-      "retweets": 2,
       "replies": 0,
       "quotes": 0,
-      "bookmarks": 0,
+      "bookmarks": 2,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 0, "retweets": 2, "replies": 0 }
+    "growth": { "views": 0, "likes": 7, "retweets": 1, "replies": 0 }
   },
   {
     "tags": [ "Finance", "Economy", "Politics" ],
-    "user": { "followersCount": 10514562 },
+    "user": { "followersCount": 10514646 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134740687677473143",
-    "fullText": "Forget healthspan — middle-aged men are facing pressure to increase their “hotspans.” This is how they're doing it. (from the archive) https://t.co/iAKDXH5MTn",
-    "createdAt": "Sun Dec 20 20:00:16 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134798015307120767",
+    "fullText": "Here’s the latest news and analysis on the oil market https://t.co/oM98QYdBFK",
+    "createdAt": "Sun Dec 20 23:48:04 +0000 2026",
     "metrics": {
       "likes": 2,
       "retweets": 1,
       "replies": 0,
       "quotes": 0,
-      "bookmarks": 1,
+      "bookmarks": 0,
       "views": 0
     },
     "growth": { "views": 0, "likes": 2, "retweets": 1, "replies": 0 }
   },
   {
     "tags": [ "Finance", "Economy" ],
-    "user": { "followersCount": 350668 },
+    "user": { "followersCount": 350669 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134685703837741193",
-    "fullText": "RT @Richard_Casey: One reason why I left the sell-side. No accountability for being consistently wrong. In fact, if your bullish but wrong…",
-    "createdAt": "Sun Dec 20 16:21:46 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134782006764753220",
+    "fullText": "RT @ArcadiaEconomic: @SantiagoAuFund Dummy, I already explained it to you several times. \n\nI simply wanted you to know that I think you're…",
+    "createdAt": "Sun Dec 20 22:44:27 +0000 2026",
     "metrics": {
       "likes": 0,
       "retweets": 1,
@@ -1446,36 +1480,36 @@
   },
   {
     "tags": [ "Politics", "Economy", "Science" ],
-    "user": { "followersCount": 26355102 },
+    "user": { "followersCount": 26355269 },
     "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134740669650371058",
-    "fullText": "It is customary for attendees to participate in team-building group activities during the annual sales conference. Previous exercises have passed off without incident. This one did not https://t.co/cYXgrffhXf\n\nIllustration: Paul Blow https://t.co/hDC9LHDwnu",
-    "createdAt": "Sun Dec 20 20:00:11 +0000 2026",
+    "tweetUrl": "https://x.com/undefined/status/2134796005014995335",
+    "fullText": "Are closet liberals climbing the Communist Party’s ranks? When current leaders retire, rising stars from the seventh generation (born in the 1960s and the 1970s) could take top jobs in the party  https://t.co/bpdFgt9oWy",
+    "createdAt": "Sun Dec 20 23:40:04 +0000 2026",
     "metrics": {
-      "likes": 1,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "bookmarks": 1,
-      "views": 0
-    },
-    "growth": { "views": 0, "likes": 1, "retweets": 0, "replies": 0 }
-  },
-  {
-    "tags": [ "Finance", "Economy", "Politics", "Geopolitics" ],
-    "user": { "followersCount": 3440038 },
-    "images": [],
-    "tweetUrl": "https://x.com/undefined/status/2134743183342850374",
-    "fullText": "Sacks Mocks \"God Emperor Dario\" As Nvidia, Musk Join Revolt Against Anthropic https://t.co/djLCF6Fdoj",
-    "createdAt": "Sun Dec 20 20:10:11 +0000 2026",
-    "metrics": {
-      "likes": 3,
+      "likes": 0,
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
       "bookmarks": 0,
       "views": 0
     },
-    "growth": { "views": 0, "likes": 3, "retweets": 0, "replies": 0 }
+    "growth": { "views": 0, "likes": 0, "retweets": 0, "replies": 0 }
+  },
+  {
+    "tags": [ "Finance", "Economy", "Politics" ],
+    "user": { "followersCount": 10514646 },
+    "images": [],
+    "tweetUrl": "https://x.com/undefined/status/2134798767765295520",
+    "fullText": "These New Year’s pledges have one thing in common: They buck the conventional wisdom (via @opinion)  https://t.co/V6UXjjbv51",
+    "createdAt": "Sun Dec 20 23:51:03 +0000 2026",
+    "metrics": {
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 0
+    },
+    "growth": { "views": 0, "likes": 0, "retweets": 0, "replies": 0 }
   }
 ]
